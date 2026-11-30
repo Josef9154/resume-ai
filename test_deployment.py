@@ -33,6 +33,7 @@ class DeploymentTests(unittest.TestCase):
         self.assertIn("CORPORATE EXPERIENCE", download)
         self.assertIn("ENTREPRENEURIAL EXPERIENCE", download)
         self.assertIn("ACADEMIC OPPORTUNITIES", download)
+        self.assertNotIn("rounded from", download)
         self.assertLess(download.index("CORPORATE EXPERIENCE"), download.index("EDUCATION:"))
         self.assertLess(download.index("ENTREPRENEURIAL EXPERIENCE"), download.index("EDUCATION:"))
         self.assertNotIn("VIRTUAL RESUME", conversational)

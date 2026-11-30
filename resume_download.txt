@@ -55,11 +55,11 @@ Pursue adjunct faculty, executive-in-residence, research fellowship, and industr
 EDUCATION:
 
 PhD - Organization & Management, Specialization in Project Management
-Capella University | August 31, 2017 | GPA: 3.85 (rounded from 3.786)
+Capella University | August 31, 2017 | GPA: 3.85
 Delta Mu Delta - highest PhD honors
 
 MS - Data Science
-Bellevue University | June 30, 2021 | GPA: 4.0 (rounded from 3.934)
+Bellevue University | June 30, 2021 | GPA: 4.0
 Summa cum laude
 
 MS - Organizational Leadership, Concentration in Strategic Innovation & Change
@@ -71,7 +71,7 @@ Bethel University | August 7, 2010 | GPA: 4.0
 Summa cum laude
 
 BS - Management & Organizational Development
-Bethel University | May 9, 2009 | GPA: 3.85 (rounded from 3.82)
+Bethel University | May 9, 2009 | GPA: 3.85
 Magna cum laude
 
 CERTIFICATIONS & EXTRAS:

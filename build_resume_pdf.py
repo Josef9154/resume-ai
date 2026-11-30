@@ -40,22 +40,37 @@ def build():
     subheading = ParagraphStyle("Subheading", parent=styles["Normal"], fontName="Helvetica-Bold", fontSize=9.2, leading=11.5, textColor="#203a35", spaceBefore=4, spaceAfter=2, keepWithNext=True)
     body = ParagraphStyle("Body", parent=styles["BodyText"], fontName="Helvetica", fontSize=8.6, leading=10.8, textColor="#202d2c", spaceAfter=3)
     bullet = ParagraphStyle("Bullet", parent=body, leftIndent=12, firstLineIndent=-8, bulletIndent=0, spaceAfter=2)
+    education_degree = ParagraphStyle("EducationDegree", parent=body, fontName="Helvetica-Bold", fontSize=9.2, leading=11.5, textColor="#174d42", spaceBefore=5, spaceAfter=1, keepWithNext=True)
+    education_detail = ParagraphStyle("EducationDetail", parent=body, fontName="Helvetica-Oblique", fontSize=8.6, leading=10.8, textColor="#4f625d", spaceAfter=1, keepWithNext=True)
+    education_honor = ParagraphStyle("EducationHonor", parent=body, fontName="Helvetica-BoldOblique", fontSize=8.6, leading=10.8, textColor="#657e72", spaceAfter=3)
 
     lines = [ascii_text(line.rstrip()) for line in (ROOT / "resume_download.txt").read_text(encoding="utf-8").splitlines()]
     header = Table([[paragraph("Joseph Rochelle, PhD", header_name)], [paragraph("VIRTUAL RESUME  |  AI, STRATEGY, ORCHESTRATION, INVESTMENT & GOVERNANCE", header_role)], [paragraph("Jrochelle1056@outlook.com  |  +1 931 257 1056", header_contact)]], colWidths=[7.2 * inch])
     header.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#174d42")), ("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 14), ("TOPPADDING", (0, 0), (-1, 0), 12), ("BOTTOMPADDING", (0, 0), (-1, 0), 2), ("TOPPADDING", (0, 1), (-1, 1), 1), ("BOTTOMPADDING", (0, 1), (-1, 1), 2), ("TOPPADDING", (0, 2), (-1, 2), 2), ("BOTTOMPADDING", (0, 2), (-1, 2), 11)]))
     story = [header, Spacer(1, 8)]
     skip = {"NAME: Joseph Rochelle, PhD", "JOSEPH ROCHELLE, PhD", "AI, Strategy, Orchestration, Investment & Governance Leader", "Jrochelle1056@outlook.com | +1 931 257 1056"}
+    in_education = False
     for raw in lines:
         line = raw.strip()
         if not line or line in skip:
             continue
         if line == "ENTREPRENEURIAL EXPERIENCE:":
             story.append(PageBreak())
+        if line == "EDUCATION:":
+            in_education = True
+        if line == "CERTIFICATIONS & EXTRAS:":
+            in_education = False
         if line.startswith("-"):
             story.append(paragraph("- " + line[1:].strip(), bullet))
         elif re.fullmatch(r"[A-Z][A-Z0-9 &/(),.'+-]{3,}", line):
-            story.append(paragraph(line.title() if line not in {"AI", "ML", "DL"} else line, heading))
+            label = line.rstrip(":")
+            story.append(paragraph(label.title() if label not in {"AI", "ML", "DL"} else label, heading))
+        elif in_education and "|" in line:
+            story.append(paragraph(line, education_detail))
+        elif in_education and (line.startswith("GPA:") or "cum laude" in line.lower() or line.startswith("Delta Mu Delta")):
+            story.append(paragraph(line, education_honor))
+        elif in_education:
+            story.append(paragraph(line, education_degree))
         elif line.endswith(":") and len(line) < 90:
             story.append(paragraph(line[:-1], subheading))
         else:
