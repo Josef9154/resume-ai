@@ -7,11 +7,38 @@
       "What is your dog’s name",
       "What is your dog's name"
     ],
-    "answer": "Eli is my dog, a Schnauzer with a big personality. He loves watching cartoons all day, and he is always ready for lots of walks. He also enjoys Starbucks pup cups, and I like dressing him up for events.",
+    "answer": "Eli is my salt-and-pepper Schnauzer with a big personality. He hangs out all day watching Bluey, then comes to talk to me when he wants the channel changed. He is always ready for lots of walks, enjoys Starbucks pup cups, and I like dressing him up for events.",
     "evidence": [
       {
         "file": "about_me.txt",
-        "quote": "Eli is my dog, a Schnauzer with a big personality. He loves watching cartoons all day, and he is always ready for lots of walks."
+        "quote": "Eli is my salt-and-pepper Schnauzer with a big personality. He hangs out all day watching Bluey, then comes to talk to me when he wants the channel changed."
+      }
+    ]
+  },
+  {
+    "questions": [
+      "What degrees have you earned",
+      "What is your educational background",
+      "Tell me about your degrees",
+      "What is your GPA"
+    ],
+    "answer": "I hold five degrees: a BS in Management & Organizational Development from Bethel University, a Master of Business Administration from Bethel University, a PhD in Organization & Management with a Project Management specialization from Capella University, an MS in Data Science from Bellevue University, and an MS in Organizational Leadership with a concentration in Strategic Innovation & Change from the University of Denver. My displayed GPAs are 3.85, 4.0, 3.85, 4.0, and 4.0, respectively. The BS carries Magna cum laude honors, the MBA and both master's degrees carry Summa cum laude honors, and the PhD carries Delta Mu Delta recognition for highest PhD honors.",
+    "evidence": [
+      {
+        "file": "resume.txt",
+        "quote": "PhD – Organization & Management"
+      },
+      {
+        "file": "resume.txt",
+        "quote": "Honor: Delta Mu Delta – highest PhD honors"
+      },
+      {
+        "file": "resume.txt",
+        "quote": "Honor: Magna cum laude"
+      },
+      {
+        "file": "resume.txt",
+        "quote": "Honor: Summa cum laude"
       }
     ]
   },
@@ -46,7 +73,7 @@
       "What are your greatest accomplishments",
       "What are your biggest achievements"
     ],
-    "answer": "A few results stand out: owning more than 2,000 business cases, models, and performance-management results as a strategic innovation and transformation governance owner; about $1.2B in digital revenue impact; an average of $300M in annual cost savings; and leading a portfolio of roughly 300 products and services.",
+    "answer": "A few accomplishments stand out: owning more than 2,000 business cases, models, and performance-management results; about $1.2B in digital revenue impact; an average of $300M in annual cost savings; leading a portfolio of roughly 300 products and services; and making my father proud before he passed away. He inspired me to become an entrepreneur and to practice servant leadership through stewardship and service to others.",
     "evidence": [
       {
         "file": "resume.txt",
@@ -63,6 +90,10 @@
       {
         "file": "resume.txt",
         "quote": "approximately 300 products and services"
+      },
+      {
+        "file": "resume.txt",
+        "quote": "One of my greatest accomplishments is making my father proud before he passed away."
       }
     ]
   },
@@ -113,11 +144,11 @@
       "What do you enjoy outside of work",
       "Tell me about your personal interests"
     ],
-  "answer": "I live fitness, so I find myself doing some form of movement all the time. I also love hanging out with my dog, Eli, a Schnauzer with a big personality. He loves watching cartoons all day and going on lots of walks. We still enjoy Starbucks pup cups, and I dress him up for events.",
+  "answer": "I live fitness, so I find myself doing some form of movement all the time. I also love hanging out with my dog, Eli, my salt-and-pepper Schnauzer. He hangs out watching Bluey, comes to talk to me when he wants the channel changed, and enjoys lots of walks, Starbucks pup cups, and getting dressed up for events.",
     "evidence": [
       {
         "file": "about_me.txt",
-      "quote": "Eli is my dog, a Schnauzer with a big personality. He loves watching cartoons all day, and he is always ready for lots of walks."
+        "quote": "Eli is my salt-and-pepper Schnauzer with a big personality. He hangs out all day watching Bluey, then comes to talk to me when he wants the channel changed."
     },
     {
       "file": "about_me.txt",

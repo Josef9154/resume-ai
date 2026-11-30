@@ -21,6 +21,8 @@ class DeploymentTests(unittest.TestCase):
         html = (ROOT / "static/index.html").read_text(encoding="utf-8")
         self.assertIn('src="static/profile.png"', html)
         self.assertIn('fetch("chat",', html)
+        self.assertIn("VIRTUAL RESUME", html)
+        self.assertIn('download="Joseph-Rochelle-Virtual-Resume.pdf"', html)
         self.assertNotIn('fetch("/chat",', html)
 
     def test_private_listener(self):
@@ -99,11 +101,21 @@ class ProfileCoverageTests(unittest.TestCase):
 
     def test_eli_is_retrieved(self):
         docs = TextResumeIndex(ROOT).similarity_search("Tell me about Eli", 3)
-        self.assertTrue(any("Eli is my dog" in d.page_content for d in docs))
+        self.assertTrue(any("salt-and-pepper Schnauzer" in d.page_content for d in docs))
 
     def test_education_keeps_details(self):
         docs = TextResumeIndex(ROOT).similarity_search("What degrees have you earned?", 3)
-        self.assertTrue(any("EDUCATION" in d.page_content and "Executive MBA" in d.page_content and "MS – Data Science" in d.page_content for d in docs))
+        self.assertTrue(any("EDUCATION" in d.page_content and "Master of Business Administration" in d.page_content and "Delta Mu Delta" in d.page_content for d in docs))
+
+    def test_education_honors_and_family_legacy_are_directly_answered(self):
+        from answer_cache import ProfileAnswers
+        answers = ProfileAnswers(ROOT)
+        degree_answer = answers.direct("What degrees have you earned")
+        accomplishment_answer = answers.direct("What are your greatest accomplishments")
+        self.assertIn("Delta Mu Delta", degree_answer)
+        self.assertIn("Magna cum laude", degree_answer)
+        self.assertIn("Summa cum laude", degree_answer)
+        self.assertIn("making my father proud", accomplishment_answer)
 
     def test_unknown_topic_has_no_arbitrary_matches(self):
         self.assertEqual(TextResumeIndex(ROOT).similarity_search("zebrafish", 3), [])
