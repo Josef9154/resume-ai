@@ -25,6 +25,18 @@ class DeploymentTests(unittest.TestCase):
         self.assertIn('download="Joseph-Rochelle-Virtual-Resume.pdf"', html)
         self.assertNotIn('fetch("/chat",', html)
 
+    def test_download_resume_is_separate_from_conversational_sources(self):
+        download = (ROOT / "resume_download.txt").read_text(encoding="utf-8")
+        conversational = (ROOT / "resume.txt").read_text(encoding="utf-8")
+        self.assertIn("Jrochelle1056@outlook.com", download)
+        self.assertIn("+1 931 257 1056", download)
+        self.assertIn("CORPORATE EXPERIENCE", download)
+        self.assertIn("ENTREPRENEURIAL EXPERIENCE", download)
+        self.assertIn("ACADEMIC OPPORTUNITIES", download)
+        self.assertLess(download.index("CORPORATE EXPERIENCE"), download.index("EDUCATION:"))
+        self.assertLess(download.index("ENTREPRENEURIAL EXPERIENCE"), download.index("EDUCATION:"))
+        self.assertNotIn("VIRTUAL RESUME", conversational)
+
     def test_private_listener(self):
         service = (ROOT / "deploy/resume-ai.service").read_text()
         self.assertIn("--host 127.0.0.1 --port 8200", service)

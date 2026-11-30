@@ -40,9 +40,9 @@ def build():
     bullet = ParagraphStyle("Bullet", parent=body, leftIndent=12, firstLineIndent=-8, bulletIndent=0, spaceAfter=3)
     small = ParagraphStyle("Small", parent=body, fontSize=8.5, leading=11)
 
-    lines = [ascii_text(line.rstrip()) for line in (ROOT / "resume.txt").read_text(encoding="utf-8").splitlines()]
+    lines = [ascii_text(line.rstrip()) for line in (ROOT / "resume_download.txt").read_text(encoding="utf-8").splitlines()]
     story = [paragraph("Joseph Rochelle, PhD", title), paragraph("VIRTUAL RESUME", subtitle), HRFlowable(width="100%", thickness=0.8, color="#dce4df"), Spacer(1, 10)]
-    skip = {"NAME: Joseph Rochelle, PhD"}
+    skip = {"NAME: Joseph Rochelle, PhD", "JOSEPH ROCHELLE, PhD"}
     for raw in lines:
         line = raw.strip()
         if not line or line in skip:
