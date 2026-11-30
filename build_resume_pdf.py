@@ -4,8 +4,9 @@ import re
 from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import LETTER
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+from reportlab.lib import colors
 from reportlab.lib.units import inch
-from reportlab.platypus import HRFlowable, PageBreak, Paragraph, SimpleDocTemplate, Spacer
+from reportlab.platypus import HRFlowable, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 
 ROOT = Path(__file__).resolve().parent
@@ -24,7 +25,7 @@ def paragraph(text: str, style: ParagraphStyle) -> Paragraph:
 def draw_footer(canvas, document):
     canvas.saveState()
     canvas.setFont("Helvetica", 8)
-    canvas.setFillColorRGB(0.38, 0.45, 0.43)
+    canvas.setFillColorRGB(0.30, 0.40, 0.38)
     canvas.drawString(0.65 * inch, 0.42 * inch, "Joseph Rochelle - Virtual Resume")
     canvas.drawRightString(7.85 * inch, 0.42 * inch, f"Page {document.page}")
     canvas.restoreState()
@@ -32,21 +33,25 @@ def draw_footer(canvas, document):
 
 def build():
     styles = getSampleStyleSheet()
-    title = ParagraphStyle("Title", parent=styles["Title"], fontName="Helvetica-Bold", fontSize=22, leading=26, alignment=TA_CENTER, textColor="#24594b", spaceAfter=5)
-    subtitle = ParagraphStyle("Subtitle", parent=styles["Normal"], fontName="Helvetica", fontSize=10, leading=14, alignment=TA_CENTER, textColor="#65736f", spaceAfter=18)
-    heading = ParagraphStyle("Heading", parent=styles["Heading2"], fontName="Helvetica-Bold", fontSize=11, leading=14, textColor="#24594b", spaceBefore=12, spaceAfter=6, keepWithNext=True)
-    subheading = ParagraphStyle("Subheading", parent=styles["Normal"], fontName="Helvetica-Bold", fontSize=10, leading=13, textColor="#202d2c", spaceBefore=6, spaceAfter=2, keepWithNext=True)
-    body = ParagraphStyle("Body", parent=styles["BodyText"], fontName="Helvetica", fontSize=9, leading=12, textColor="#202d2c", spaceAfter=5)
-    bullet = ParagraphStyle("Bullet", parent=body, leftIndent=12, firstLineIndent=-8, bulletIndent=0, spaceAfter=3)
-    small = ParagraphStyle("Small", parent=body, fontSize=8.5, leading=11)
+    header_name = ParagraphStyle("HeaderName", parent=styles["Title"], fontName="Helvetica-Bold", fontSize=21, leading=24, textColor=colors.white, spaceAfter=2)
+    header_role = ParagraphStyle("HeaderRole", parent=styles["Normal"], fontName="Helvetica", fontSize=9.5, leading=12, textColor="#d7f1e7", spaceAfter=2)
+    header_contact = ParagraphStyle("HeaderContact", parent=styles["Normal"], fontName="Helvetica", fontSize=8.5, leading=11, textColor="#ffffff")
+    heading = ParagraphStyle("Heading", parent=styles["Heading2"], fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor="#174d42", spaceBefore=8, spaceAfter=5, leftIndent=6, borderPadding=(3, 5, 3, 5), backColor="#e7f2ed", borderColor="#79b99d", borderWidth=0, keepWithNext=True)
+    subheading = ParagraphStyle("Subheading", parent=styles["Normal"], fontName="Helvetica-Bold", fontSize=9.2, leading=11.5, textColor="#203a35", spaceBefore=4, spaceAfter=2, keepWithNext=True)
+    body = ParagraphStyle("Body", parent=styles["BodyText"], fontName="Helvetica", fontSize=8.6, leading=10.8, textColor="#202d2c", spaceAfter=3)
+    bullet = ParagraphStyle("Bullet", parent=body, leftIndent=12, firstLineIndent=-8, bulletIndent=0, spaceAfter=2)
 
     lines = [ascii_text(line.rstrip()) for line in (ROOT / "resume_download.txt").read_text(encoding="utf-8").splitlines()]
-    story = [paragraph("Joseph Rochelle, PhD", title), paragraph("VIRTUAL RESUME", subtitle), HRFlowable(width="100%", thickness=0.8, color="#dce4df"), Spacer(1, 10)]
-    skip = {"NAME: Joseph Rochelle, PhD", "JOSEPH ROCHELLE, PhD"}
+    header = Table([[paragraph("Joseph Rochelle, PhD", header_name)], [paragraph("VIRTUAL RESUME  |  AI, STRATEGY, ORCHESTRATION, INVESTMENT & GOVERNANCE", header_role)], [paragraph("Jrochelle1056@outlook.com  |  +1 931 257 1056", header_contact)]], colWidths=[7.2 * inch])
+    header.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#174d42")), ("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 14), ("TOPPADDING", (0, 0), (-1, 0), 12), ("BOTTOMPADDING", (0, 0), (-1, 0), 2), ("TOPPADDING", (0, 1), (-1, 1), 1), ("BOTTOMPADDING", (0, 1), (-1, 1), 2), ("TOPPADDING", (0, 2), (-1, 2), 2), ("BOTTOMPADDING", (0, 2), (-1, 2), 11)]))
+    story = [header, Spacer(1, 8)]
+    skip = {"NAME: Joseph Rochelle, PhD", "JOSEPH ROCHELLE, PhD", "AI, Strategy, Orchestration, Investment & Governance Leader", "Jrochelle1056@outlook.com | +1 931 257 1056"}
     for raw in lines:
         line = raw.strip()
         if not line or line in skip:
             continue
+        if line == "ENTREPRENEURIAL EXPERIENCE:":
+            story.append(PageBreak())
         if line.startswith("-"):
             story.append(paragraph("- " + line[1:].strip(), bullet))
         elif re.fullmatch(r"[A-Z][A-Z0-9 &/(),.'+-]{3,}", line):
