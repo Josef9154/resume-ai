@@ -71,9 +71,19 @@
     "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: No. I do not have a criminal background."}]
   },
   {
-    "questions": ["What is your social media", "What social accounts do you have", "Can I follow you", "Social media", "What is your LinkedIn", "What is your LinkedIn profile", "Can I connect with you on LinkedIn", "LinkedIn"],
+    "questions": ["What is your social media", "What social accounts do you have", "Can I follow you", "Social media"],
     "answer": "My social media accounts are private. My public LinkedIn profile is https://www.linkedin.com/in/joseph-rochelle-phd-3355941a6/.",
     "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: My social media accounts are private. My public LinkedIn profile is https://www.linkedin.com/in/joseph-rochelle-phd-3355941a6/."}]
+  },
+  {
+    "questions": ["LinkedIn", "LinkedIn?", "Linked in", "Linked in?", "What's your LinkedIn", "What is your LinkedIn", "What is your LinkedIn profile", "Can I connect with you on LinkedIn"],
+    "answer": "My public LinkedIn profile is https://www.linkedin.com/in/joseph-rochelle-phd-3355941a6/.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: My public LinkedIn profile is https://www.linkedin.com/in/joseph-rochelle-phd-3355941a6/."}]
+  },
+  {
+    "questions": ["What is your Facebook", "What is your Instagram", "What is your Twitter", "What is your X account", "What is your TikTok", "What other social media do you have", "What social media besides LinkedIn"],
+    "answer": "My other social media accounts are private. Please contact me directly for those details.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: My other social media accounts are private. Please contact me directly for those details."}]
   },
   {
     "questions": ["Do you know anyone who works at Netflix", "Do you have a Netflix referral", "Who do you know at Netflix"],
