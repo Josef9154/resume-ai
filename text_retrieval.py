@@ -7,7 +7,7 @@ from types import SimpleNamespace
 class TextResumeIndex:
     def __init__(self, root):
         self.documents = []
-        for name in ("resume.txt", "about_me.txt"):
+        for name in ("resume.txt", "about_me.txt", "llm_reference.txt"):
             path = root / name
             if not path.exists():
                 continue

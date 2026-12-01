@@ -19,7 +19,7 @@ class ProfileAnswers:
 
     def revision(self):
         digest = hashlib.sha256()
-        for name in ("resume.txt", "about_me.txt", "profile_answers.json", "persona.txt"):
+        for name in ("resume.txt", "about_me.txt", "llm_reference.txt", "profile_answers.json", "persona.txt"):
             path = self.root / name
             digest.update(path.read_bytes() if path.exists() else b"")
         return digest.hexdigest()
@@ -33,7 +33,7 @@ class ProfileAnswers:
             if key not in [self.normalize(q) for q in item["questions"]]:
                 continue
             if item.get("evidence") and all(
-                e["file"] in {"resume.txt", "about_me.txt"} and
+                e["file"] in {"resume.txt", "about_me.txt", "llm_reference.txt"} and
                 (self.root / e["file"]).exists() and
                 e["quote"] in (self.root / e["file"]).read_text(encoding="utf-8")
                 for e in item["evidence"]

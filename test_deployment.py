@@ -141,6 +141,35 @@ class ProfileCoverageTests(unittest.TestCase):
                 self.assertIn("Executive Master of Business Administration", answer)
                 self.assertIn("MS in Organizational Leadership", answer)
 
+    def test_interview_profile_questions_are_grounded_and_direct(self):
+        from answer_cache import ProfileAnswers
+        answers = ProfileAnswers(ROOT)
+        expected = {
+            "Where do you live?": "Nashville",
+            "Are you remote?": "open to remote work",
+            "Can you relocate?": "can relocate",
+            "Are you a US citizen?": "U.S. citizen",
+            "Did you serve in the military?": "did not serve",
+            "Do you have a disability?": "do not have a disability",
+            "What is your ethnicity?": "identify as White",
+            "How old are you?": "contact me directly",
+            "What organizations are you part of?": "contact me directly",
+            "Do you have a criminal background?": "do not have a criminal background",
+            "What is your social media?": "LinkedIn profile",
+            "Do you know anyone who works at Netflix?": "do not know anyone",
+        }
+        for question, phrase in expected.items():
+            with self.subTest(question=question):
+                answer = answers.direct(question)
+                self.assertIsNotNone(answer)
+                self.assertIn(phrase, answer)
+
+    def test_interview_reference_is_retrievable(self):
+        docs = TextResumeIndex(ROOT).similarity_search("Where do you live and are you open to relocation?", 3)
+        combined = "\n".join(d.page_content for d in docs)
+        self.assertIn("Nashville", combined)
+        self.assertIn("relocate", combined)
+
     def test_certification_short_forms_return_complete_answer_directly(self):
         from answer_cache import ProfileAnswers
         answers = ProfileAnswers(ROOT)

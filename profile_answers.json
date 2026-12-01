@@ -17,6 +17,71 @@
   },
   {
     "questions": [
+      "Where do you live",
+      "Where are you located",
+      "What city are you in",
+      "Where are you based"
+    ],
+    "answer": "I live in Nashville, Tennessee.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: I live in Nashville, Tennessee."}]
+  },
+  {
+    "questions": ["Are you remote", "Can you work remotely", "Are you open to remote work"],
+    "answer": "Yes. I am open to remote work.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: Yes. I am open to remote work."}]
+  },
+  {
+    "questions": ["Are you open to moving", "Can you relocate", "Would you relocate", "Are you open to relocation"],
+    "answer": "Yes. I am open to moving and can relocate for the right opportunity.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: Yes. I am open to moving and can relocate for the right opportunity."}]
+  },
+  {
+    "questions": ["Are you a U.S. citizen", "Are you a US citizen", "Are you authorized to work in the United States"],
+    "answer": "Yes. I am a U.S. citizen.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: Yes. I am a U.S. citizen."}]
+  },
+  {
+    "questions": ["Are you a veteran", "Did you serve in the military", "What is your military status", "Military"],
+    "answer": "No. I did not serve in the military.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: No. I did not serve in the military."}]
+  },
+  {
+    "questions": ["Do you have a disability", "Do you need an accommodation", "Disabilities"],
+    "answer": "No. I do not have a disability to disclose. For any accommodation discussion, please contact me directly.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: No. I do not have a disability to disclose. For any accommodation discussion, please contact me directly."}]
+  },
+  {
+    "questions": ["What is your ethnicity", "What is your race", "Ethnicity"],
+    "answer": "I identify as White.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: I identify as White."}]
+  },
+  {
+    "questions": ["How old are you", "What is your age", "When were you born", "Age"],
+    "answer": "Because this is a public virtual resume, please contact me directly for personal details such as age.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: Because this is a public virtual resume, please contact me directly for personal details such as age."}]
+  },
+  {
+    "questions": ["What organizations are you part of", "What groups are you in", "What professional organizations do you belong to", "Groups or organizations"],
+    "answer": "Because this is a public virtual resume, please contact me directly for current group and organization details.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: Because this is a public virtual resume, please contact me directly for current group and organization details."}]
+  },
+  {
+    "questions": ["Do you have a criminal record", "Do you have a criminal background", "Criminal background"],
+    "answer": "No. I do not have a criminal background.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: No. I do not have a criminal background."}]
+  },
+  {
+    "questions": ["What is your social media", "What social accounts do you have", "Can I follow you", "Social media"],
+    "answer": "My social media accounts are private. My public LinkedIn profile is https://www.linkedin.com/in/joseph-rochelle-phd-3355941a6/.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: My social media accounts are private. My public LinkedIn profile is https://www.linkedin.com/in/joseph-rochelle-phd-3355941a6/."}]
+  },
+  {
+    "questions": ["Do you know anyone who works at Netflix", "Do you have a Netflix referral", "Who do you know at Netflix"],
+    "answer": "No. I do not know anyone who works at Netflix.",
+    "evidence": [{"file": "llm_reference.txt", "quote": "Expected answer: No. I do not know anyone who works at Netflix."}]
+  },
+  {
+    "questions": [
       "What degrees have you earned",
       "How many degrees do you have",
       "How many degrees have you earned",
