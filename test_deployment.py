@@ -20,6 +20,9 @@ class DeploymentTests(unittest.TestCase):
     def test_subpath_compatible_assets_and_chat(self):
         html = (ROOT / "static/index.html").read_text(encoding="utf-8")
         self.assertIn('src="static/profile.png"', html)
+        self.assertIn("ai-portfolio-banner.png", html)
+        self.assertIn("Joseph Rochelle, PhD", html)
+        self.assertIn("Jrochelle1056@outlook.com", html)
         self.assertIn('fetch("chat",', html)
         self.assertIn("VIRTUAL RESUME", html)
         self.assertIn('download="Joseph-Rochelle-Virtual-Resume.pdf"', html)
