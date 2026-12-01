@@ -48,7 +48,7 @@
       "Who are you",
       "Give me a quick overview"
     ],
-  "answer": "Welcome! I work at the intersection of entrepreneurship, strategy, innovation, transformation, and artificial intelligence. I turn complex ideas into useful systems by shaping the strategy and building the product. Through My Code Experience, I have developed a connected health and fitness ecosystem, CODE OS webOS, and CODE appOS using tools such as VS Code, Expo, and iOS and Android development workflows. I value good conversations, remain open to possibilities, and enjoy continued learning through strength training, yoga, gymnastics, and study.",
+  "answer": "Welcome! I work at the intersection of entrepreneurship, strategy, innovation, transformation, product and project management, and artificial intelligence. I turn complex ideas into useful systems by shaping the strategy, organizing the work, and building the product. Through My Code Experience, I have developed a connected health and fitness ecosystem, CODE OS webOS, and CODE appOS using tools such as VS Code, Expo, and iOS and Android development workflows. I value good conversations, remain open to possibilities, and enjoy continued learning through strength training, yoga, gymnastics, and study.",
     "evidence": [
       {
         "file": "about_me.txt",
@@ -144,7 +144,7 @@
       "What do you enjoy outside of work",
       "Tell me about your personal interests"
     ],
-  "answer": "I live fitness, so I find myself doing some form of movement all the time. I also love hanging out with my dog, Eli, my salt-and-pepper Schnauzer. He hangs out watching Bluey, comes to talk to me when he wants the channel changed, and enjoys lots of walks, Starbucks pup cups, and getting dressed up for events.",
+  "answer": "I value a disciplined morning routine that begins with the gym and coffee, followed by a clear, centered mindset. I organize my day with a 0-to-100% agenda for my priorities and tasks, eat intentionally, and often complete a second workout. I enjoy reading book series, listening to audiobooks during cardio or drives, and learning something new. Recently, I have been studying best practices, industry standards, and guiding principles for AI strategy, token optimization, organizational learning, and an academic approach to modeling the AI maturation lifecycle. For recovery, I meditate, take cold plunges, use saunas, practice yoga, and stretch. When I have extra energy, I add calisthenics and gymnastics to challenge myself, maintain a youthful physique, and preserve disciplined skills. I also enjoy spending time with my dog, Eli, my salt-and-pepper Schnauzer. He watches Bluey, comes to talk to me when he wants the channel changed, and enjoys walks, Starbucks pup cups, and getting dressed up for events.",
     "evidence": [
       {
         "file": "about_me.txt",
@@ -152,7 +152,19 @@
     },
     {
       "file": "about_me.txt",
-      "quote": "Fitness is a constant in my life. I find myself doing some form of movement all the time."
+        "quote": "I value a disciplined morning routine that begins with the gym and coffee, followed by a clear, centered mindset."
+    },
+    {
+      "file": "about_me.txt",
+      "quote": "I value a disciplined morning routine that begins with the gym and coffee, followed by a clear, centered mindset."
+    },
+    {
+      "file": "about_me.txt",
+      "quote": "Recently, I have been studying best practices, industry standards, and guiding principles for AI strategy, token optimization, organizational learning, and an academic approach to modeling the AI maturation lifecycle."
+    },
+    {
+      "file": "about_me.txt",
+      "quote": "For recovery, I meditate, take cold plunges, use saunas, practice yoga, and stretch."
       }
     ]
   },

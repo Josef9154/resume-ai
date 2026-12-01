@@ -4,7 +4,9 @@ CURRENT TITLE:
 AI, Strategy, Orchestration, Investment & Governance Leader | Associate Director of Strategy & Business Transformation – Product & Revenue Organization
 
 FUNCTIONAL SCOPE:
-Entrepreneur | Strategy | Change & Decision Leadership | Innovation & Transformation | Portfolio Project Management | Artificial Intelligence | AI/ML | Orchestration | Governance
+Entrepreneurship & Platform Building | Strategy, Change & Decision Leadership | Investment Management & Business Cases
+Portfolio, Product & Project Management | Artificial Intelligence & Emerging Technology | Computer & Data Science
+Innovation & Transformation | Governance & Orchestration
 
 CAREER EVIDENCE:
 - Investment planning scope across approximately $7.5B in capital and expense; this is planning scope, not personal spending authority, savings, or annual budget ownership.
@@ -15,9 +17,9 @@ CAREER EVIDENCE:
 - Five degrees spanning business, technology, data science, organizational leadership, and executive management.
 
 SUMMARY:
-AI and Digital Transformation Executive with 20+ years of experience leading enterprise-scale strategy, AI systems development, and multi-billion-dollar portfolio governance. Proven track record delivering $1.2B+ in digital revenue impact, $300M+ average cost optimization, and $5M–$300M OPEX reduction initiatives.
+AI and Digital Transformation Executive with 20+ years of experience leading enterprise-scale strategy, innovation, portfolio, product, and project management across emerging technology and complex operating environments. Proven track record delivering $1.2B+ in digital revenue impact, $300M+ average cost optimization, and $5M–$300M OPEX reduction initiatives.
 
-Expert in building AI systems, deploying LLM-powered applications, and leading organizational transformation across 300+ products and services. Combines executive leadership with hands-on engineering in Python, FastAPI, and modern AI architectures (RAG, vector databases, LLM orchestration).
+Expert in building AI systems, deploying LLM-powered applications, and leading organizational transformation across 300+ products and services. Combines executive leadership with hands-on product and project management, engineering in Python and FastAPI, and modern AI architectures including RAG, vector databases, and LLM orchestration.
 
 HONEST POSITIONING:
 Hybrid executive builder operating at the intersection of enterprise strategy, AI/ML systems, and large-scale transformation. Strongest in translating ambiguity into structured execution systems, driving measurable financial outcomes, and scaling organizations through AI, automation, and governance frameworks.
@@ -28,11 +30,12 @@ My leadership style is to organize the team around the opportunities with the st
 Failure is not wasted. It becomes organizational wisdom - evidence the team can use to learn, mature the process, and improve the next cycle. The goal is not only to finish one initiative, but to lap our own results year over year.
 
 APPLIED AI LEADERSHIP PROFILE:
-Executive technology leader who connects AI strategy to usable, production-oriented systems and measurable adoption. Key strengths for Director of Applied AI and related roles include:
+Executive technology leader who connects AI strategy to usable, production-oriented systems and measurable adoption. Key strengths for Director of Applied AI, emerging technology, and product leadership roles include:
 - Setting AI roadmaps, investment priorities, governance models, and practical measures of business value.
 - Serving as an internal AI Center of Excellence across product, revenue, finance, legal, sourcing, and technology stakeholders.
 - Building and deploying AI applications, retrieval systems, agent workflows, APIs, and user-facing tools with Python, FastAPI, and modern LLM platforms.
 - Translating user and business needs into prioritized product plans, specifications, prototypes, and operating processes.
+- Leading portfolio, product, and project management from business case through roadmap, delivery, adoption, and measurable outcomes.
 - Establishing responsible AI practices spanning access controls, vendor due diligence, compliance, budget guardrails, model/tool evaluation, and operational resilience.
 - Leading build-versus-buy and supplier decisions while measuring adoption, productivity, cost, and financial impact.
 - Advising executives and working credibly with engineers, analysts, finance, risk, legal, and operations teams to move ambiguous initiatives into execution.
@@ -69,6 +72,9 @@ Python, FastAPI, REST APIs, SQL, JavaScript, HTML, CSS, Git, Cloud Platforms, Ap
 LLMs: OpenAI, Claude, Grok, Google AI (Vertex AI / Antigravity), Ollama
 AI Systems: Artificial Intelligence, RAG pipelines, FAISS vector databases, prompt engineering, agent workflows
 Architecture: API design, scalable backend systems, AI integration systems
+
+TARGET ROLE ALIGNMENT:
+Leadership and product roles spanning emerging technology, artificial intelligence, consumer digital platforms, data products, commerce, cross-device experiences, and interactive entertainment ecosystems. Particularly interested in roles that connect strategy, product and project management, experimentation, AI/data platforms, and scaled user experiences.
 
 EXPERIENCE:
 

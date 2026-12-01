@@ -6,7 +6,7 @@ from reportlab.lib.pagesizes import LETTER
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib import colors
 from reportlab.lib.units import inch
-from reportlab.platypus import HRFlowable, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import HRFlowable, Image as ReportLabImage, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 
 ROOT = Path(__file__).resolve().parent
@@ -45,8 +45,11 @@ def build():
     education_honor = ParagraphStyle("EducationHonor", parent=body, fontName="Helvetica-BoldOblique", fontSize=8.6, leading=10.8, textColor="#657e72", spaceAfter=3)
 
     lines = [ascii_text(line.rstrip()) for line in (ROOT / "resume_download.txt").read_text(encoding="utf-8").splitlines()]
-    header = Table([[paragraph("Joseph Rochelle, PhD", header_name)], [paragraph("VIRTUAL RESUME  |  AI, STRATEGY, ORCHESTRATION, INVESTMENT & GOVERNANCE", header_role)], [paragraph("Jrochelle1056@outlook.com  |  +1 931 257 1056", header_contact)]], colWidths=[7.2 * inch])
-    header.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#174d42")), ("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 14), ("TOPPADDING", (0, 0), (-1, 0), 12), ("BOTTOMPADDING", (0, 0), (-1, 0), 2), ("TOPPADDING", (0, 1), (-1, 1), 1), ("BOTTOMPADDING", (0, 1), (-1, 1), 2), ("TOPPADDING", (0, 2), (-1, 2), 2), ("BOTTOMPADDING", (0, 2), (-1, 2), 11)]))
+    header_text = Table([[paragraph("Joseph Rochelle, PhD", header_name)], [paragraph("VIRTUAL RESUME  |  AI, STRATEGY, ORCHESTRATION, INVESTMENT & GOVERNANCE", header_role)], [paragraph("Jrochelle1056@outlook.com  |  +1 931 257 1056", header_contact)]], colWidths=[6.05 * inch])
+    header_text.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 4), ("TOPPADDING", (0, 0), (-1, 0), 12), ("BOTTOMPADDING", (0, 0), (-1, 0), 2), ("TOPPADDING", (0, 1), (-1, 1), 1), ("BOTTOMPADDING", (0, 1), (-1, 1), 2), ("TOPPADDING", (0, 2), (-1, 2), 2), ("BOTTOMPADDING", (0, 2), (-1, 2), 11)]))
+    profile_photo = ReportLabImage(str(ROOT / "static" / "profile.png"), width=0.72 * inch, height=0.96 * inch, mask="auto")
+    header = Table([[header_text, profile_photo]], colWidths=[6.15 * inch, 1.05 * inch], rowHeights=[1.16 * inch])
+    header.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#174d42")), ("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LEFTPADDING", (0, 0), (0, 0), 0), ("RIGHTPADDING", (0, 0), (0, 0), 0), ("LEFTPADDING", (1, 0), (1, 0), 0), ("RIGHTPADDING", (1, 0), (1, 0), 12), ("TOPPADDING", (1, 0), (1, 0), 0), ("BOTTOMPADDING", (1, 0), (1, 0), 0)]))
     story = [header, Spacer(1, 8)]
     skip = {"NAME: Joseph Rochelle, PhD", "JOSEPH ROCHELLE, PhD", "AI, Strategy, Orchestration, Investment & Governance Leader", "Jrochelle1056@outlook.com | +1 931 257 1056"}
     in_education = False
