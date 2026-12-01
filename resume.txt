@@ -19,7 +19,7 @@ CAREER EVIDENCE:
 SUMMARY:
 AI and Digital Transformation Executive with 20+ years of experience leading enterprise-scale strategy, innovation, portfolio, product, and project management across emerging technology and complex operating environments. Proven track record delivering $1.2B+ in digital revenue impact, $300M+ average cost optimization, and $5M–$300M OPEX reduction initiatives.
 
-Expert in building AI systems, deploying LLM-powered applications, and leading organizational transformation across 300+ products and services. Combines executive leadership with hands-on product and project management, engineering in Python and FastAPI, and modern AI architectures including RAG, vector databases, and LLM orchestration.
+Expert in building AI systems, deploying LLM-powered applications, and leading organizational transformation across 300+ products and services. Combines executive leadership with hands-on product and project management, engineering in Python and FastAPI, and modern AI architectures including RAG, vector databases, and LLM orchestration. Proven financial impact includes $425M in revenue generation, $50M-$300M in cost optimization, and $5M-$750M in cost rationalization.
 
 HONEST POSITIONING:
 Hybrid executive builder operating at the intersection of enterprise strategy, AI/ML systems, and large-scale transformation. Strongest in translating ambiguity into structured execution systems, driving measurable financial outcomes, and scaling organizations through AI, automation, and governance frameworks.
@@ -100,6 +100,7 @@ Associate Director – Business Strategy & Governance | March 2019–March 2022
 
 Data Scientist – Voice, Chat & Social Analytics | October 2015–March 2019
 - Developed and maintained national contact-driver classification and digital analytics models across voice, chat, and social channels.
+- Applied expert-level NLP and ML text analytics with a focus on retrieval-augmented generation (RAG), translating unstructured language into actionable customer and business insights.
 - Built executive reporting and analytics using Aster Teradata, EDW, Hadoop, MySQL, vGrid, Python, R, Clarabridge, and Verint.
 
 Front-Line Leadership | March 2005–October 2015
@@ -200,15 +201,15 @@ Accounting Manager | Customer Service Manager
 
 EDUCATION (ALL DEGREES):
 
-PhD – Organization & Management
+PhD – Organizational Leadership & Management
 Capella University | Winter Quarter 2011 (January 2011) – August 31, 2017
-Specialization: Project Management
+Specialization: Portfolio Project Management
 GPA: 3.85 (rounded from 3.786)
 Honor: Delta Mu Delta – highest PhD honors
 
-MS – Data Science
+MS – Data Science Programming (AI/ML/Deep Learning)
 Bellevue University | Winter 2018 term – June 30, 2021
-Specialization: Artificial Intelligence & Machine Learning
+Specialization: Artificial Intelligence, Machine Learning & Deep Learning
 GPA: 4.0 (rounded from 3.934)
 Honor: Summa cum laude
 
@@ -218,7 +219,7 @@ Concentration: Strategic Innovation & Change
 GPA: 4.0
 Honor: Summa cum laude
 
-Master of Business Administration
+Executive Master of Business Administration
 Bethel University | Summer 2009 – August 7, 2010
 GPA: 4.0
 Honor: Summa cum laude
@@ -260,6 +261,8 @@ Black Belt VLSS
 Green Belt VLSS
 Yellow Belt VLSS
 Six Sigma Black Belt (Certified)
+Six Sigma Green Belt
+Six Sigma Yellow Belt
 Advanced Agile Certification
 Advanced Product Certification
 Scrum Master Certification

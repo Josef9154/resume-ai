@@ -2,7 +2,7 @@ AI, Strategy, Orchestration, Investment & Governance Leader
 Jrochelle1056@outlook.com | +1 931 257 1056
 
 EXECUTIVE PROFILE:
-AI and Digital Transformation Executive with 20+ years of experience leading enterprise-scale strategy, innovation, portfolio, product, and project management across emerging technology and complex operating environments. Proven record of approximately $1.2B in digital revenue impact, approximately $300M in average annual cost optimization, and $5M-$300M OPEX reduction initiatives.
+AI and Digital Transformation Executive with 20+ years of experience leading enterprise-scale strategy, innovation, portfolio, product, and project management across emerging technology and complex operating environments. Proven record of approximately $1.2B in digital revenue impact, $425M in revenue generation, $50M-$300M in cost optimization, and $5M-$750M in cost rationalization.
 
 CORE DISCIPLINES:
 Entrepreneurship & Platform Building | Strategy, Change & Decision Leadership | Innovation & Transformation
@@ -30,6 +30,7 @@ Associate Director - Business Strategy & Governance | March 2019-March 2022
 
 Data Scientist - Voice, Chat & Social Analytics | October 2015-March 2019
 - Engineered national contact-driver classification and digital analytics models across voice, chat, and social channels.
+- Applied expert-level NLP and ML text analytics with a focus on retrieval-augmented generation (RAG), translating unstructured language into actionable customer and business insights.
 - Produced executive reporting and analytics using Aster Teradata, EDW, Hadoop, MySQL, vGrid, Python, R, Clarabridge, and Verint.
 
 Front-Line Leadership | March 2005-October 2015
@@ -59,11 +60,11 @@ Pursue adjunct faculty, executive-in-residence, research fellowship, and industr
 
 EDUCATION:
 
-PhD - Organization & Management, Specialization in Project Management
+PhD - Organizational Leadership & Management, Specialization in Portfolio Project Management
 Capella University | August 31, 2017 | GPA: 3.85
 Delta Mu Delta - highest PhD honors
 
-MS - Data Science
+MS - Data Science Programming (AI/ML/Deep Learning)
 Bellevue University | June 30, 2021 | GPA: 4.0
 Summa cum laude
 
@@ -71,7 +72,7 @@ MS - Organizational Leadership, Concentration in Strategic Innovation & Change
 University of Denver | August 22, 2025 | GPA: 4.0
 Summa cum laude
 
-Master of Business Administration
+Executive Master of Business Administration
 Bethel University | August 7, 2010 | GPA: 4.0
 Summa cum laude
 
@@ -80,5 +81,5 @@ Bethel University | May 9, 2009 | GPA: 3.85
 Magna cum laude
 
 CERTIFICATIONS & EXTRAS:
-Google Generative AI Certification | Google Applied AI Certifications | Google Vertex AI / Machine Learning Engineering Certification | Google Cloud AI & Data Engineering Certification | Master Black Belt Six Sigma | Six Sigma Black Belt | Apple & Google App Developer | Advanced Agile | Advanced Product | Scrum Master | Design Thinking
+Google Generative AI Certification | Google Applied AI Certifications | Google Vertex AI / Machine Learning Engineering Certification | Google Cloud AI & Data Engineering Certification | Master Black Belt Six Sigma | Six Sigma Black Belt | Six Sigma Green Belt | Six Sigma Yellow Belt | Apple & Google App Developer | Advanced Agile | Advanced Product | Scrum Master | Design Thinking
 

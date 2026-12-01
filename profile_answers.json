@@ -22,11 +22,11 @@
       "Tell me about your degrees",
       "What is your GPA"
     ],
-    "answer": "I hold five degrees: a BS in Management & Organizational Development from Bethel University, a Master of Business Administration from Bethel University, a PhD in Organization & Management with a Project Management specialization from Capella University, an MS in Data Science from Bellevue University, and an MS in Organizational Leadership with a concentration in Strategic Innovation & Change from the University of Denver. My displayed GPAs are 3.85, 4.0, 3.85, 4.0, and 4.0, respectively. The BS carries Magna cum laude honors, the MBA and both master's degrees carry Summa cum laude honors, and the PhD carries Delta Mu Delta recognition for highest PhD honors.",
+    "answer": "I hold five degrees: a BS in Management & Organizational Development from Bethel University, an Executive Master of Business Administration from Bethel University, a PhD in Organizational Leadership & Management with a Portfolio Project Management specialization from Capella University, an MS in Data Science Programming with AI, Machine Learning, and Deep Learning from Bellevue University, and an MS in Organizational Leadership with a concentration in Strategic Innovation & Change from the University of Denver. My displayed GPAs are 3.85, 4.0, 3.85, 4.0, and 4.0, respectively. The BS carries Magna cum laude honors, the MBA and both master's degrees carry Summa cum laude honors, and the PhD carries Delta Mu Delta recognition for highest PhD honors.",
     "evidence": [
       {
         "file": "resume.txt",
-        "quote": "PhD – Organization & Management"
+      "quote": "PhD – Organizational Leadership & Management"
       },
       {
         "file": "resume.txt",
@@ -73,7 +73,7 @@
       "What are your greatest accomplishments",
       "What are your biggest achievements"
     ],
-    "answer": "A few accomplishments stand out: owning more than 2,000 business cases, models, and performance-management results; about $1.2B in digital revenue impact; an average of $300M in annual cost savings; leading a portfolio of roughly 300 products and services; and making my father proud before he passed away. He inspired me to become an entrepreneur and to practice servant leadership through stewardship and service to others.",
+    "answer": "A few accomplishments stand out: owning more than 2,000 business cases, models, and performance-management results; approximately $1.2B in digital revenue impact; $425M in revenue generation; $50M-$300M in cost optimization; $5M-$750M in cost rationalization; leading a portfolio of roughly 300 products and services; and making my father proud before he passed away. He inspired me to become an entrepreneur and to practice servant leadership through stewardship and service to others.",
     "evidence": [
       {
         "file": "resume.txt",
