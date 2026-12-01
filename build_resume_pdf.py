@@ -36,6 +36,7 @@ def build():
     header_name = ParagraphStyle("HeaderName", parent=styles["Title"], fontName="Helvetica-Bold", fontSize=21, leading=24, textColor=colors.white, spaceAfter=2)
     header_role = ParagraphStyle("HeaderRole", parent=styles["Normal"], fontName="Helvetica", fontSize=9.5, leading=12, textColor="#d7f1e7", spaceAfter=2)
     header_contact = ParagraphStyle("HeaderContact", parent=styles["Normal"], fontName="Helvetica", fontSize=8.5, leading=11, textColor="#ffffff")
+    header_url = ParagraphStyle("HeaderUrl", parent=styles["Normal"], fontName="Helvetica", fontSize=7.5, leading=9, textColor="#d7f1e7")
     heading = ParagraphStyle("Heading", parent=styles["Heading2"], fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor="#174d42", spaceBefore=8, spaceAfter=5, leftIndent=6, borderPadding=(3, 5, 3, 5), backColor="#e7f2ed", borderColor="#79b99d", borderWidth=0, keepWithNext=True)
     subheading = ParagraphStyle("Subheading", parent=styles["Normal"], fontName="Helvetica-Bold", fontSize=9.2, leading=11.5, textColor="#203a35", spaceBefore=4, spaceAfter=2, keepWithNext=True)
     body = ParagraphStyle("Body", parent=styles["BodyText"], fontName="Helvetica", fontSize=8.6, leading=10.8, textColor="#202d2c", spaceAfter=3)
@@ -45,8 +46,8 @@ def build():
     education_honor = ParagraphStyle("EducationHonor", parent=body, fontName="Helvetica-BoldOblique", fontSize=8.6, leading=10.8, textColor="#657e72", spaceAfter=3)
 
     lines = [ascii_text(line.rstrip()) for line in (ROOT / "resume_download.txt").read_text(encoding="utf-8").splitlines()]
-    header = Table([[paragraph("Joseph Rochelle, PhD", header_name)], [paragraph("VIRTUAL RESUME  |  AI, STRATEGY, ORCHESTRATION, INVESTMENT & GOVERNANCE", header_role)], [paragraph("Jrochelle1056@outlook.com  |  +1 931 257 1056", header_contact)]], colWidths=[7.2 * inch])
-    header.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#174d42")), ("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 14), ("TOPPADDING", (0, 0), (-1, 0), 12), ("BOTTOMPADDING", (0, 0), (-1, 0), 2), ("TOPPADDING", (0, 1), (-1, 1), 1), ("BOTTOMPADDING", (0, 1), (-1, 1), 2), ("TOPPADDING", (0, 2), (-1, 2), 2), ("BOTTOMPADDING", (0, 2), (-1, 2), 11)]))
+    header = Table([[paragraph("Joseph Rochelle, PhD", header_name)], [paragraph("VIRTUAL RESUME  |  AI, STRATEGY, ORCHESTRATION, INVESTMENT & GOVERNANCE", header_role)], [paragraph("Jrochelle1056@outlook.com  |  +1 931 257 1056", header_contact)], [paragraph("https://api.mycodeexperience.com/JosephRochelle/", header_url)]], colWidths=[7.2 * inch])
+    header.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#174d42")), ("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 14), ("TOPPADDING", (0, 0), (-1, 0), 12), ("BOTTOMPADDING", (0, 0), (-1, 0), 2), ("TOPPADDING", (0, 1), (-1, 1), 1), ("BOTTOMPADDING", (0, 1), (-1, 1), 2), ("TOPPADDING", (0, 2), (-1, 2), 2), ("BOTTOMPADDING", (0, 2), (-1, 2), 2), ("TOPPADDING", (0, 3), (-1, 3), 0), ("BOTTOMPADDING", (0, 3), (-1, 3), 8)]))
     story = [header, Spacer(1, 8)]
     skip = {"NAME: Joseph Rochelle, PhD", "JOSEPH ROCHELLE, PhD", "AI, Strategy, Orchestration, Investment & Governance Leader", "Jrochelle1056@outlook.com | +1 931 257 1056"}
     in_education = False
