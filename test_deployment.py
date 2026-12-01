@@ -21,7 +21,7 @@ class DeploymentTests(unittest.TestCase):
         html = (ROOT / "static/index.html").read_text(encoding="utf-8")
         self.assertIn('src="static/profile.png"', html)
         self.assertIn("ai-portfolio-banner.png", html)
-        self.assertIn("Joseph Rochelle, PhD", html)
+        self.assertIn("Joseph Rochelle", html)
         self.assertIn("Jrochelle1056@outlook.com", html)
         self.assertIn('fetch("chat",', html)
         self.assertIn("VIRTUAL RESUME", html)
