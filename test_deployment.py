@@ -167,6 +167,11 @@ class ProfileCoverageTests(unittest.TestCase):
                 self.assertIsNotNone(answer)
                 self.assertIn(phrase, answer)
 
+    def test_linkedin_profile_is_a_direct_reference_answer(self):
+        from answer_cache import ProfileAnswers
+        answer = ProfileAnswers(ROOT).direct("What is your LinkedIn profile?")
+        self.assertIn("https://www.linkedin.com/in/joseph-rochelle-phd-3355941a6/", answer)
+
     def test_interview_reference_is_retrievable(self):
         docs = TextResumeIndex(ROOT).similarity_search("Where do you live and are you open to relocation?", 3)
         combined = "\n".join(d.page_content for d in docs)
