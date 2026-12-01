@@ -32,14 +32,22 @@ class ProfileAnswers:
         for item in json.loads(path.read_text(encoding="utf-8")):
             if key not in [self.normalize(q) for q in item["questions"]]:
                 continue
-            if item.get("evidence") and all(
-                e["file"] in {"resume.txt", "about_me.txt", "llm_reference.txt"} and
-                (self.root / e["file"]).exists() and
-                e["quote"] in (self.root / e["file"]).read_text(encoding="utf-8")
-                for e in item["evidence"]
-            ):
+            if self._has_valid_evidence(item):
+                return item["answer"]
+        for item in json.loads(path.read_text(encoding="utf-8")):
+            if not any(self.normalize(phrase) in key for phrase in item.get("triggers", [])):
+                continue
+            if self._has_valid_evidence(item):
                 return item["answer"]
         return None
+
+    def _has_valid_evidence(self, item):
+        return bool(item.get("evidence")) and all(
+            e["file"] in {"resume.txt", "about_me.txt", "llm_reference.txt"} and
+            (self.root / e["file"]).exists() and
+            e["quote"] in (self.root / e["file"]).read_text(encoding="utf-8")
+            for e in item["evidence"]
+        )
 
     def key(self, question, model):
         return (self.revision(), model, self.normalize(question))

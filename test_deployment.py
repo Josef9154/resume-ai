@@ -170,6 +170,19 @@ class ProfileCoverageTests(unittest.TestCase):
         self.assertIn("Nashville", combined)
         self.assertIn("relocate", combined)
 
+    def test_strategy_topics_route_to_fast_grounded_answers(self):
+        from answer_cache import ProfileAnswers
+        answers = ProfileAnswers(ROOT)
+        cases = (
+            ("Have you done project management?", "portfolio, product, and project management"),
+            ("What is your change leadership strategy?", "dichotomy of people and process"),
+            ("What is decision leadership?", "stakeholder alignment, cadence management"),
+            ("How do you approach strategy?", "strategy as a team sport"),
+        )
+        for question, phrase in cases:
+            with self.subTest(question=question):
+                self.assertIn(phrase, answers.direct(question))
+
     def test_certification_short_forms_return_complete_answer_directly(self):
         from answer_cache import ProfileAnswers
         answers = ProfileAnswers(ROOT)
