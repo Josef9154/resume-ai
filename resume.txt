@@ -4,7 +4,7 @@ CURRENT TITLE:
 AI, Strategy, Orchestration, Investment & Governance Leader | Associate Director of Strategy & Business Transformation – Product & Revenue Organization
 
 FUNCTIONAL SCOPE:
-Strategy | Change & Decision Leadership | Portfolio Project Management | AI/ML | Orchestration | Governance | Enterprise Transformation | Entrepreneur
+Entrepreneur | Strategy | Change & Decision Leadership | Innovation & Transformation | Portfolio Project Management | Artificial Intelligence | AI/ML | Orchestration | Governance
 
 CAREER EVIDENCE:
 - Investment planning scope across approximately $7.5B in capital and expense; this is planning scope, not personal spending authority, savings, or annual budget ownership.
@@ -61,13 +61,13 @@ SKILLS:
 AI Strategy, Machine Learning, Deep Learning, Digital Transformation, Enterprise Portfolio Governance
 Revenue Growth, Cost Optimization, OPEX Optimization
 Organizational Design, Workforce Transformation, Change Management
-Process Automation, Lean Six Sigma (VLSS), Business Optimization, Advanced Agile, Advanced Product
+Process Automation, Master Black Belt Six Sigma, Business Optimization, Advanced Agile, Advanced Product
 Executive Leadership, Stakeholder Management, Board-Level Communication
 
 TECH STACK:
-Python, FastAPI, REST APIs, SQL, JavaScript, HTML, CSS, Git, Cloud Platforms
+Python, FastAPI, REST APIs, SQL, JavaScript, HTML, CSS, Git, Cloud Platforms, Apple & Google App Development
 LLMs: OpenAI, Claude, Grok, Google AI (Vertex AI / Antigravity), Ollama
-AI Systems: RAG pipelines, FAISS vector databases, prompt engineering, agent workflows
+AI Systems: Artificial Intelligence, RAG pipelines, FAISS vector databases, prompt engineering, agent workflows
 Architecture: API design, scalable backend systems, AI integration systems
 
 EXPERIENCE:
@@ -249,7 +249,7 @@ Google Applied AI Certifications
 Google Vertex AI / Machine Learning Engineering Certification
 Google Cloud AI & Data Engineering Certification
 
-Master Black Belt VLSS
+Master Black Belt Six Sigma
 Black Belt VLSS
 Green Belt VLSS
 Yellow Belt VLSS
