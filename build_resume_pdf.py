@@ -35,7 +35,7 @@ def draw_footer(canvas, document):
 
 class VisualBanner(Flowable):
     """Cropped AI portfolio artwork with deterministic branded overlays."""
-    def __init__(self, width=7.2 * inch, height=1.70 * inch):
+    def __init__(self, width=7.2 * inch, height=2.35 * inch):
         super().__init__()
         self.width = width
         self.height = height
@@ -58,33 +58,34 @@ class VisualBanner(Flowable):
             scale = max(self.width / iw, self.height / ih)
             draw_w, draw_h = iw * scale, ih * scale
             canvas.drawImage(image, (self.width - draw_w) / 2, (self.height - draw_h) / 2, draw_w, draw_h, mask="auto")
-        canvas.setFillColor(colors.Color(0, 0, 0, alpha=0.22))
+        canvas.setFillAlpha(1)
+        canvas.setFillColor(colors.Color(0, 0, 0, alpha=0.18))
         canvas.rect(0, 0, self.width, self.height, fill=1, stroke=0)
         canvas.setFillAlpha(1)
         canvas.setFillColor(colors.HexColor("#050909"))
-        canvas.rect(0, 0, 4.42 * inch, self.height, fill=1, stroke=0)
+        canvas.rect(0, 0, 4.68 * inch, self.height, fill=1, stroke=0)
         canvas.restoreState()
         canvas.setFillColor(colors.HexColor("#8ae8c2"))
-        canvas.setFont("Helvetica-Bold", 6.8)
-        canvas.drawString(0.30 * inch, self.height - 0.62 * inch, "EXECUTIVE & TECHNICAL PORTFOLIO")
+        canvas.setFont("Helvetica-Bold", 7.5)
+        canvas.drawString(0.30 * inch, self.height - 0.42 * inch, "VIRTUAL RESUME")
         canvas.setFillColor(colors.white)
-        canvas.setFont("Helvetica-Bold", 11.5)
-        canvas.drawString(0.30 * inch, self.height - 0.88 * inch, "ARTIFICIAL INTELLIGENCE")
-        canvas.drawString(0.30 * inch, self.height - 1.08 * inch, "APPLIED SCIENCE &")
+        canvas.setFont("Helvetica-Bold", 20)
+        canvas.drawString(0.30 * inch, self.height - 0.86 * inch, "Joseph Rochelle, PhD")
+        canvas.setFont("Helvetica-Bold", 10.2)
+        canvas.drawString(0.30 * inch, self.height - 1.18 * inch, "AI, STRATEGY, ORCHESTRATION,")
         canvas.setFillColor(colors.HexColor("#8ae8c2"))
-        canvas.drawString(0.30 * inch, self.height - 1.28 * inch, "ENTERPRISE TRANSFORMATION")
+        canvas.drawString(0.30 * inch, self.height - 1.38 * inch, "INVESTMENT & GOVERNANCE")
         canvas.setFillColor(colors.white)
         canvas.setFont("Helvetica", 7.5)
-        canvas.drawString(0.30 * inch, 0.21 * inch, "JOSEPH ROCHELLE  |  VIRTUAL RESUME")
+        canvas.drawString(0.30 * inch, 0.48 * inch, "Jrochelle1056@outlook.com  |  +1 931 257 1056")
+        canvas.setFillColor(colors.HexColor("#d7f1e7"))
+        canvas.setFont("Helvetica", 6.6)
+        canvas.drawString(0.30 * inch, 0.25 * inch, "https://api.mycodeexperience.com/JosephRochelle/")
         canvas.restoreState()
 
 
 def build():
     styles = getSampleStyleSheet()
-    header_name = ParagraphStyle("HeaderName", parent=styles["Title"], fontName="Helvetica-Bold", fontSize=21, leading=24, textColor=colors.white, spaceAfter=2)
-    header_role = ParagraphStyle("HeaderRole", parent=styles["Normal"], fontName="Helvetica", fontSize=9.5, leading=12, textColor="#d7f1e7", spaceAfter=2)
-    header_contact = ParagraphStyle("HeaderContact", parent=styles["Normal"], fontName="Helvetica", fontSize=8.5, leading=11, textColor="#ffffff")
-    header_url = ParagraphStyle("HeaderUrl", parent=styles["Normal"], fontName="Helvetica", fontSize=7.5, leading=9, textColor="#d7f1e7")
     heading = ParagraphStyle("Heading", parent=styles["Heading2"], fontName="Helvetica-Bold", fontSize=10.5, leading=13, textColor="#174d42", spaceBefore=8, spaceAfter=5, leftIndent=6, borderPadding=(3, 5, 3, 5), backColor="#e7f2ed", borderColor="#79b99d", borderWidth=0, keepWithNext=True)
     subheading = ParagraphStyle("Subheading", parent=styles["Normal"], fontName="Helvetica-Bold", fontSize=9.2, leading=11.5, textColor="#203a35", spaceBefore=4, spaceAfter=2, keepWithNext=True)
     body = ParagraphStyle("Body", parent=styles["BodyText"], fontName="Helvetica", fontSize=8.6, leading=10.8, textColor="#202d2c", spaceAfter=3)
@@ -94,9 +95,7 @@ def build():
     education_honor = ParagraphStyle("EducationHonor", parent=body, fontName="Helvetica-BoldOblique", fontSize=8.3, leading=9.8, textColor="#657e72", spaceAfter=2)
 
     lines = [ascii_text(line.rstrip()) for line in (ROOT / "resume_download.txt").read_text(encoding="utf-8").splitlines()]
-    header = Table([[paragraph("Joseph Rochelle, PhD", header_name)], [paragraph("VIRTUAL RESUME  |  AI, STRATEGY, ORCHESTRATION, INVESTMENT & GOVERNANCE", header_role)], [paragraph("Jrochelle1056@outlook.com  |  +1 931 257 1056", header_contact)], [paragraph("https://api.mycodeexperience.com/JosephRochelle/", header_url)]], colWidths=[7.2 * inch])
-    header.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#174d42")), ("LEFTPADDING", (0, 0), (-1, -1), 14), ("RIGHTPADDING", (0, 0), (-1, -1), 14), ("TOPPADDING", (0, 0), (-1, 0), 12), ("BOTTOMPADDING", (0, 0), (-1, 0), 2), ("TOPPADDING", (0, 1), (-1, 1), 1), ("BOTTOMPADDING", (0, 1), (-1, 1), 2), ("TOPPADDING", (0, 2), (-1, 2), 2), ("BOTTOMPADDING", (0, 2), (-1, 2), 2), ("TOPPADDING", (0, 3), (-1, 3), 0), ("BOTTOMPADDING", (0, 3), (-1, 3), 8)]))
-    story = [VisualBanner(), Spacer(1, 8), header, Spacer(1, 8)]
+    story = [VisualBanner(), Spacer(1, 12)]
     skip = {"NAME: Joseph Rochelle, PhD", "JOSEPH ROCHELLE, PhD", "AI, Strategy, Orchestration, Investment & Governance Leader", "Jrochelle1056@outlook.com | +1 931 257 1056"}
     in_education = False
     for raw in lines:
