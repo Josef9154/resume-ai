@@ -35,7 +35,7 @@ def draw_footer(canvas, document):
 
 class VisualBanner(Flowable):
     """Cropped AI portfolio artwork with deterministic branded overlays."""
-    def __init__(self, width=7.2 * inch, height=2.35 * inch):
+    def __init__(self, width=7.2 * inch, height=1.78 * inch):
         super().__init__()
         self.width = width
         self.height = height
@@ -64,20 +64,20 @@ class VisualBanner(Flowable):
         canvas.restoreState()
         canvas.setFillColor(colors.HexColor("#8ae8c2"))
         canvas.setFont("Helvetica-Bold", 7.5)
-        canvas.drawString(0.34 * inch, self.height - 0.40 * inch, "VIRTUAL RESUME")
+        canvas.drawString(0.30 * inch, self.height - 0.28 * inch, "VIRTUAL RESUME")
         canvas.setFillColor(colors.white)
-        canvas.setFont("Helvetica-Bold", 18)
-        canvas.drawString(0.34 * inch, self.height - 0.82 * inch, "Joseph Rochelle, PhD")
+        canvas.setFont("Helvetica-Bold", 15.5)
+        canvas.drawString(0.30 * inch, self.height - 0.61 * inch, "Joseph Rochelle, PhD")
         canvas.setFillColor(colors.HexColor("#8ae8c2"))
-        canvas.setFont("Helvetica-Bold", 10.5)
-        canvas.drawString(0.34 * inch, self.height - 1.15 * inch, "AI, STRATEGY, ORCHESTRATION,")
-        canvas.drawString(0.34 * inch, self.height - 1.38 * inch, "INVESTMENT & GOVERNANCE")
+        canvas.setFont("Helvetica-Bold", 8.6)
+        canvas.drawString(0.30 * inch, self.height - 0.88 * inch, "AI, STRATEGY, ORCHESTRATION,")
+        canvas.drawString(0.30 * inch, self.height - 1.08 * inch, "INVESTMENT & GOVERNANCE")
         canvas.setFillColor(colors.white)
-        canvas.setFont("Helvetica", 7.8)
-        canvas.drawString(0.34 * inch, 0.48 * inch, "Jrochelle1056@outlook.com  |  +1 931 257 1056")
+        canvas.setFont("Helvetica", 6.6)
+        canvas.drawString(0.30 * inch, 0.34 * inch, "Jrochelle1056@outlook.com  |  +1 931 257 1056")
         canvas.setFillColor(colors.HexColor("#d7f1e7"))
-        canvas.setFont("Helvetica", 6.8)
-        canvas.drawString(0.34 * inch, 0.25 * inch, "https://api.mycodeexperience.com/JosephRochelle/")
+        canvas.setFont("Helvetica", 5.8)
+        canvas.drawString(0.30 * inch, 0.17 * inch, "https://api.mycodeexperience.com/JosephRochelle/")
         canvas.restoreState()
 
 
