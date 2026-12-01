@@ -21,8 +21,13 @@
       "How many degrees do you have",
       "How many degrees have you earned",
       "How many degrees",
+      "degrees",
+      "degree",
       "What is your educational background",
       "Tell me about your degrees",
+      "Tell me about degrees",
+      "Tell me about degree",
+      "What are my degrees",
       "Tell me about your education",
       "List all five degrees",
       "What are all of your degrees",
@@ -51,12 +56,15 @@
   {
     "questions": [
       "What certifications do you have",
+      "certifications",
+      "certification",
       "Tell me about your certifications",
+      "Tell me about certifications",
       "What professional certifications have you earned",
       "List your certifications",
       "What Six Sigma certifications do you have"
     ],
-    "answer": "My certifications and professional credentials cover artificial intelligence, data, software development, process improvement, product delivery, and design. They include Google Generative AI Certification; Google Applied AI Certifications; Google Vertex AI and Machine Learning Engineering Certification; Google Cloud AI & Data Engineering Certification; Master Black Belt Six Sigma; Six Sigma Black Belt, Green Belt, and Yellow Belt; Apple & Google App Developer; Advanced Agile Certification; Advanced Product Certification; Scrum Master Certification; and Design Thinking Certification. In practical terms, the AI and data credentials support applied AI, machine learning, cloud data, and engineering work. The Six Sigma credentials support process analysis, root-cause improvement, quality management, and disciplined operational transformation. The Agile, Product, Scrum, and Design Thinking credentials support product discovery, delivery, facilitation, user-centered problem solving, and cross-functional execution.",
+    "answer": "My certifications and professional credentials cover artificial intelligence, data, software development, process improvement, product delivery, and design. They include Google Generative AI Certification; Google Applied AI Certifications; Google Vertex AI and Machine Learning Engineering Certification; Google Cloud AI & Data Engineering Certification; Master Black Belt Six Sigma; Six Sigma Black Belt; Six Sigma Green Belt; Six Sigma Yellow Belt; Apple & Google App Developer; Advanced Agile Certification; Advanced Product Certification; Scrum Master Certification; and Design Thinking Certification. In practical terms, the AI and data credentials support applied AI, machine learning, cloud data, and engineering work. The Six Sigma credentials support process analysis, root-cause improvement, quality management, and disciplined operational transformation. The Agile, Product, Scrum, and Design Thinking credentials support product discovery, delivery, facilitation, user-centered problem solving, and cross-functional execution.",
     "evidence": [
       {
         "file": "resume.txt",

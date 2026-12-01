@@ -130,6 +130,28 @@ class ProfileCoverageTests(unittest.TestCase):
         self.assertIn("Summa cum laude", degree_answer)
         self.assertIn("making my father proud", accomplishment_answer)
 
+    def test_degree_short_forms_return_all_five_degrees_directly(self):
+        from answer_cache import ProfileAnswers
+        answers = ProfileAnswers(ROOT)
+        for question in ("degrees?", "degree", "tell me about degrees?", "how many degrees?"):
+            with self.subTest(question=question):
+                answer = answers.direct(question)
+                self.assertIsNotNone(answer)
+                self.assertIn("I hold five degrees", answer)
+                self.assertIn("Executive Master of Business Administration", answer)
+                self.assertIn("MS in Organizational Leadership", answer)
+
+    def test_certification_short_forms_return_complete_answer_directly(self):
+        from answer_cache import ProfileAnswers
+        answers = ProfileAnswers(ROOT)
+        for question in ("certifications?", "tell me about certifications"):
+            with self.subTest(question=question):
+                answer = answers.direct(question)
+                self.assertIsNotNone(answer)
+                self.assertIn("Master Black Belt Six Sigma", answer)
+                self.assertIn("Six Sigma Green Belt", answer)
+                self.assertIn("Six Sigma Yellow Belt", answer)
+
     def test_unknown_topic_has_no_arbitrary_matches(self):
         self.assertEqual(TextResumeIndex(ROOT).similarity_search("zebrafish", 3), [])
 
